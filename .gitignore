@@ -1,0 +1,40 @@
+# Dependencies & virtualenvs
+node_modules/
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Uploads / local data
+uploads/
+backend/uploads/
+backend/app/uploads/
+
+# Build & tooling
+dist/
+dist-ssr/
+*.local
+logs/
+*.log
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
